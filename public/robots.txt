@@ -1,0 +1,35 @@
+# MM Entulho - Brasília
+# Robots.txt para Cloudflare Pages
+
+# Permitir todos os bots por padrão
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /_astro/
+Disallow: /_middleware/
+Disallow: /.well-known/
+Crawl-delay: 1
+
+# Google - sem restrição de velocidade
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Baidu
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+# Yandex
+User-agent: Yandex
+Allow: /
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://mmentulho.com.br/sitemap-index.xml
